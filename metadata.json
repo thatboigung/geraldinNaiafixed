@@ -1,0 +1,8 @@
+{
+  "name": "Naia Portfolio & Store",
+  "description": "An artisanal portfolio and shop by artist and fashion designer Geraldin Knife, featuring hand-looped knitwear creation, custom orders, and detailed catalogues.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
